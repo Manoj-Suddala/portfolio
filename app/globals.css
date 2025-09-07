@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme{
+  
+  --font-family-outfit: ["Outfit", "sans-serif"];
+  --font-family-ovo: ["Ovo", "serif"];
+  ----color-lightHover: #fcf4ff;
+  --color-dark: #9b7ba7;
+  --color-lightText: #11001F;
+  
+}
+  
+
+*{
+  font-family: 'Outfit','Ovo', sans-serif;
+}
